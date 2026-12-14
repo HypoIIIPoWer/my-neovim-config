@@ -18,6 +18,9 @@ keymap.set("n", "<leader>sh", "<C-w>s") -- 竖直新增窗口
 -- 取消高亮
 keymap.set("n", "<leader>nh", ":nohl<CR>")
 
+-- 呼出终端
+
+
 -- ------------- 插件 --------------- ---
 -- neo-tree
 keymap.set("n", "<leader>e", ":Neotree toggle<CR>")
